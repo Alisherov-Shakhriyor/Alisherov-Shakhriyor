@@ -2,6 +2,10 @@
 <h3 align="center">Full-Stack Developer · Founder of <a href="https://versora.uz">Versora.uz</a> & Verscoder</h3>
 
 <p align="center">
+  <a href="https://github.com/Alisherov-Shakhriyor"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=1F4BFF&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Founder+of+Versora.uz;Telegram+Mini+Apps+%26+Web+Platforms;AI+tools+%26+automation" alt="Typing SVG"/></a>
+</p>
+
+<p align="center">
   <a href="https://versora.uz"><img src="https://img.shields.io/badge/Website-versora.uz-0A0A0C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
   <a href="https://instagram.com/verscoder.uz"><img src="https://img.shields.io/badge/Instagram-@verscoder.uz-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <img src="https://komarev.com/ghpvc/?username=Alisherov-Shakhriyor&style=for-the-badge&color=1F4BFF&label=PROFILE+VIEWS" alt="Profile views"/>
@@ -54,6 +58,14 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Alisherov-Shakhriyor&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
+
+### 🐍 Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alisherov-Shakhriyor/Alisherov-Shakhriyor/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Alisherov-Shakhriyor/Alisherov-Shakhriyor/output/github-snake.svg"/>
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Alisherov-Shakhriyor/Alisherov-Shakhriyor/output/github-snake-dark.svg"/>
+</picture>
 
 ---
 
